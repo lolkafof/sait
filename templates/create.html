@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block head %}
+<title>Создавайте</title>
+<link rel="stylesheet" href="{{url_for('static', filename='css/create.css')}}">
+{% endblock %}
+
+
+{% block content %}
+
+    <div class="header">
+        <h1>Оставьте заявку для вашего проекта:</h1>
+    </div>
+    <div class="textoviki">
+        <form action="/create" method="POST">
+            <input type="text" placeholder="Имя" name="username" required>
+            <input type="text" placeholder="Тема проекта" name="theme" required>
+            <input type="text" placeholder="Email" name="email" required>
+            <textarea placeholder="Расскажите, что хотите сделать:" name="about" class="about-proekt" required></textarea>
+            <button type="submit" class="bikini-button">Отправить заявку</button>
+        </form>
+    </div>
+
+
+{% endblock %}
+
+
+

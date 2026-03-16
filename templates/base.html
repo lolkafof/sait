@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    {% block head %} {% endblock %}
+    <link rel="stylesheet" href="{{url_for('static', filename='css/main.css')}}">
+    <style>
+    </style>
+</head>
+<body>
+    <div class="mena">
+        <div class="menu">
+            <a href="/">Главная</a>
+            <a href="/biznes">Купить</a>
+            <a href="/company">Компания</a>
+            <img class="ekbclient" src="{{ url_for('static', filename='images/ekbclient.png') }}" alt="Профиль">
+            <a href="/create">Создать</a>
+            <a href="/report">Помощь</a>
+            <a href="/">Корзина</a>
+        </div>
+            <a class="profiled" href="/login">
+                <img src="{{ url_for('static', filename='images/profile.png') }}" alt="Профиль">
+            </a>
+    </div>
+
+    {% block content %} {% endblock %}
+
+    <footer class="main-container2">
+        <div class="footer-content">
+            <div class="footer-info">
+                <h3>Все права защищены кем-то?</h3>
+                <p>Связь с нами: <span class="phone-number">8-800-555-35-35</span></p>
+            </div>
+            
+            <div class="footer-copyright">
+                <h2>Copyright © EkbClient 2026</h2>
+            </div>
+        </div>
+</footer>
+</body>
+</html> 

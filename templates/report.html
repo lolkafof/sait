@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+{% block head %}
+<link rel="stylesheet" href="{{url_for('static', filename='css/create.css')}}">
+<title>Send Report - EkbClient</title>
+{% endblock %}
+
+{% block content %}
+    <div class="header">
+        <h1>Сообщите об ошибке / оставьте жалобу:</h1>
+    </div>
+    <div class="textoviki">
+        <form action="/report" method="POST">
+            <input type="text" placeholder="Имя" name="username" required>
+            <input type="text" placeholder="Тема / причина" name="theme" required>
+            <input type="text" placeholder="Email" name="email" required>
+            <textarea placeholder="Расскажите, что случилось:" name="about" class="about-proekt" required></textarea>
+            <button type="submit" class="bikini-button">Отправить заявку</button>
+        </form>
+    </div>
+{% endblock %}

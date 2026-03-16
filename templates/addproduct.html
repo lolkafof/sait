@@ -1,0 +1,28 @@
+{% extends 'base.html' %}
+
+{% block head %}
+    <link rel="stylesheet" href="{{url_for('static', filename='css/sign.css')}}">
+    <style>
+        .body{
+            overflow: hidden;
+        }
+    </style>
+    <title>EkbClient - AddProduct</title>
+{% endblock %}
+
+{% block content %}
+
+    <div class="header">
+        <h1>Добавьте ваш продукт</h1>
+    </div>
+    
+    <div class="login">
+        <form action="/addproduct" method="post">
+            <input type="text" placeholder="Name" name="name" required>
+            <input type="text" placeholder="Description" name="description" required>
+            <input type="text" placeholder="Price" name="price" required>
+            <input type="text" placeholder="добавьте картинку" name="image" required>
+            <button type="submit" class="bikini-button">Добавть продукт</button>
+        </form>
+    </div>
+{% endblock %}

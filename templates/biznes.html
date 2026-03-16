@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% block head %}
+<link rel="stylesheet" href="{{url_for('static', filename='css/biznes.css')}}">
+<title>EkbClient - Продукты</title>
+{% endblock %}
+
+{% block content %}
+<body>
+
+    <div class="header">
+        <h1>Продукты для вас:</h1>
+    </div>
+    {% if products %}
+    <div class="main-container">
+        {% for product in products %}
+        <div class="products-item">
+            <h1>{{ product.name }}</h1>
+            <img src="{{ url_for('static', filename=product.image) }}" alt="{{ product.name }}">
+            <p>{{ product.description }}</p>
+            <h2>{{ product.price }} USDT</h2>
+            <a href="/buy" class="bikini-button">Купить продукт</a>
+        </div>
+        {% endfor %}
+
+    {% else %}
+    <h1 class="none-products">Пока нету продуктов</h1>
+    {% endif %}
+    </div>
+
+{% endblock %}
+
+

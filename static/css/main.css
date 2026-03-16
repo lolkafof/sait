@@ -1,0 +1,220 @@
+body {
+    background: url('../images/bg.png') center/cover no-repeat fixed;
+    min-height: 100vh; 
+    color: black;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    font-style: normal;
+    
+    display: flex;
+    flex-direction: column;
+    margin: 0; 
+}
+
+.profiled img{
+    width: 78px;
+    height: 78px;
+    border-radius: 35px;
+    background: linear-gradient(135deg,#121213,#4A4A4A);
+    margin-left: 10px;
+    margin-top: 3px;
+    margin-top: 20px;
+}
+
+.ekbclient{
+    width: 44px;
+    height: 44px;
+    border-radius: 35px;
+    background: linear-gradient(135deg,#121213,#4A4A4A);
+    margin-left: 10px;
+    margin-top: 3px;
+}
+.mena{
+    display: flex;
+}
+
+.main-container2 {
+    background: rgba(24, 24, 24, 0.85);
+    backdrop-filter: blur(10px);
+    color: #b0b0b0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+    width: 100%;
+    box-sizing: border-box;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    animation: fadeInUp 0.8s ease;
+    margin-top: auto; 
+}
+
+
+.footer-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+    max-width: 1200px;
+    flex-wrap: wrap; 
+    gap: 20px;
+}
+
+.footer-info h3 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    color: whitesmoke;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.footer-info p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.phone-number {
+    color: #fa8669; 
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.phone-number:hover {
+    color: #ffaa90;
+    text-shadow: 0 0 10px rgba(250, 134, 105, 0.5);
+}
+
+.footer-copyright h2 {
+    margin: 0;
+    font-size: 16px;
+    color: #777;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.none-products{
+    text-align: center;
+    color: #ffffff;
+    animation: fadeInUp 0.8s ease; 
+}
+
+.menu{
+    background: linear-gradient(135deg,#121213,#4A4A4A);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 20px;
+    border-radius: 50px;
+    width: 90%;
+    margin-top: 20px;
+}
+.menu a{
+    color: white;
+    text-decoration: none;
+    padding-bottom: 10px;
+    font-size: 20px; 
+    border-bottom:6px solid black;
+    border-radius: 10px;
+    font-weight: 1000;
+    transition: all 0.2s ease;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px 250px;
+    animation: reverse;
+    text-shadow: 2px 2px 4px rgba(206, 33, 33, 0.3);
+}
+
+
+
+.header h1{
+    font-size: 60px;
+    text-align: center;
+    color: whitesmoke;
+    animation: fadeInUp 0.8s ease;
+}
+
+.header h2{ 
+    font-size: 40px;
+    text-align: center;
+    color: whitesmoke;
+    animation: fadeInUp 0.8s ease;
+}
+
+.abort{
+    width: 400px;
+    text-align: center;
+    align-self: center;
+    color: black;
+    background-color: blanchedalmond;
+    animation: fadeInUp 0.8s ease;
+}   
+.header p{
+    text-align: center;
+    font-size: 24px;
+    color: whitesmoke;
+    animation: fadeInUp 0.8s ease;
+}
+
+.header div{
+    padding: 10px 30px; /*если 1 значение- с каждыой стороны одинаковый отступ. 1значение-сверху снизу(y) 2 значение-слева справа (x)*/
+    font-size:  18px;
+    border-radius: 10px;
+    width: 350px;
+    text-align: center;
+    color: white;
+    background-color: #fa8669;
+}
+
+.abort h1{
+    color: black;
+    background-color: blanchedalmond;
+}
+
+        
+.bikini-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #1a1a1a, #7532a8);
+    color: white;
+    padding: 14px 32px;
+    font-size: 18px;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 50px;
+    margin-top: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 7px 15px rgba(117, 50, 168, 0.3);
+    animation: fadeInUp 0.8s ease;
+}
+
+.knopka{
+    align-self: center;
+    text-align: center;
+}
+        
+.bikini-button:hover {
+    transform: translateY(-3px);
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
+}
+
+
+.menu a:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 9px 19px rgba(117, 50, 168, 0.4);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

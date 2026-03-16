@@ -1,0 +1,8 @@
+h2{
+    display: flex;
+    color: white;
+    align-self: center;
+    text-align: center;
+    margin: 0 auto;
+    justify-content: space-around;
+}

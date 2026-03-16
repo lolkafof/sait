@@ -1,0 +1,45 @@
+.login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+    animation: fadeInUp 0.8s ease;
+}
+
+.login h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.login a{
+    color: white;
+}
+.login form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    max-width: 300px;
+    align-items: center;
+    animation: fadeInUp 0.8s ease;
+}
+
+.login form input {
+    text-align: center;
+    width: 100%; /* чтобы поля тоже были одинаковой ширины */
+    padding: 8px;
+    box-sizing: border-box;
+    border-radius: 12px;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

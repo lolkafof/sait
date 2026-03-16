@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block head %}
+    <link rel="stylesheet" href="{{url_for('static', filename='css/sign.css')}}">
+    <style>
+        body{
+            overflow: hidden;
+        }
+    </style>
+{% endblock %}
+
+{% block content %}
+
+    <div class="login">
+        <h1>Вход в аккаунт:</h1>
+        <form action="/login" method="post">
+            <input type="text" placeholder="login" name="username" required>
+            <input type="password" placeholder="password" name="password" required>
+            <button type="submit" class="bikini-button">Вход в аккаунт</button>
+        </form>
+        <a href="/register">Если у вас еще нет аккаунта</a>
+    </div>
+{% endblock %}

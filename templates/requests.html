@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+{% block head %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/requests.css') }}">
+<title>Reports - EkbClient</title>
+{% endblock %}
+
+{% block content %}
+
+    {% if requests %}
+    <div class="main-container">
+        {% for reqests in request %}
+        <div class="requests">
+            <h2>username:</h2>
+            <h3>{{ reqests.username }}</h3>
+            <h2>email:</h2>
+            <h3>{{ reqests.email }}</h3>
+            <h2>theme:</h2>
+            <h3>{{ reqests.theme }}</h3>
+            <p>{{ reqests.about }}</p>
+        
+        <button class="bikini-button" onclick="toggleReply(this)">Ответить</button>
+
+        <div class="reply-section" style="display: none;">
+            <form action="/viewreports" method="POST">
+                <div class="input-group">
+                    <label>От кого:</label>
+                    <input type="text" name="from" value="Moderation" readonly>
+                </div>
+                <div class="input-group">
+                    <label>Кому:</label>
+                    <input type="text" name="to_user" value="{{ reqests.username }}" readonly>
+                </div>
+                <div class="input-group">
+                    <label>Содержимое ответа:</label>
+                    <textarea name="reply_text" placeholder="Введите текст ответа..." required></textarea>
+                </div>
+                <button type="submit" class="bikini-button send-btn">Отправить</button>
+            </form>
+        </div>
+    </div>
+    <script>
+        function toggleReply(button) {
+            const section = button.nextElementSibling;
+            if (section.style.display === "none") {
+                section.style.display = "block";
+                button.innerText = "Закрыть";
+            } else {
+                section.style.display = "none";
+                button.innerText = "Ответить";
+            }
+        }
+    </script>
+    {% endfor %}
+    </div>
+    {% else %}
+    <h1 class="none-products">Пока нету заявок</h1>
+    {% endif %}
+
+{% endblock %}

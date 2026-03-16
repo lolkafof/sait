@@ -1,0 +1,62 @@
+
+.textoviki {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 40px 20px;
+    max-width: 600px;
+    margin: 0 auto;
+    animation: fadeInUp 0.8s ease;
+}
+
+.textoviki input[type="text"],
+.textoviki .about-proekt {
+    width: 100%;
+    padding: 14px 18px;
+    font-size: 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    background-color: #fafafa;
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+    outline: none;
+}
+
+
+.textoviki input::placeholder,
+.textoviki .about-proekt::placeholder {
+    color: #aaa;
+    font-style: italic;
+}
+
+.textoviki input[type="text"]:focus,
+.textoviki .about-proekt:focus {
+    border-color: #6611b4;
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+}
+
+
+.textoviki .about-proekt {
+    min-height: 120px;
+    resize: vertical;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.pepe{
+    align-self: center;
+    margin-left: 42.5%;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

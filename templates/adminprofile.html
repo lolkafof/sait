@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block head %}
+<link rel="stylesheet" href="{{url_for('static', filename='css/profile.css')}}">
+<title>Admin pannel - EkbClient</title>
+{% endblock %}
+
+
+{% block content %}
+<h1>Welcome to admin pannel</h1>
+    <div class="user-info">
+        <img class="profile-image" src="{{ url_for('static', filename='images/profile.png') }}" alt="">
+        <div class="user-details">
+            <h2>Ваш логин: {{ username }}</h2>
+            <h2>Ваш индентификатор: {{ user_id }}</h2>
+            <h2>Ваш пароль: {{ password }}</h2>
+            <h2>Ваша должность в компании: {{ job }}</h2>
+        </div>
+        <div class="logout">
+            <a href="/logout">
+                <img src="{{ url_for('static', filename='images/logout.png') }}" alt="">
+            </a>
+        </div>
+    </div>
+
+    <div class="moderation">
+        <a href="/addproduct" class="bikini-button">Добавить / удалить продукт </a>
+        <a href="/requests" class="bikini-button">Просмотреть все заявки</a>
+        <a href="/viewreports" class="bikini-button">Просмотреть все жалобы</a>
+    </div>
+{% endblock %}
